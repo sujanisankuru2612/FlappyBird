@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./favicon.ico"/>
+    <title>Flappy Bird Game</title>
+    <link rel="stylesheet" href="bird.css">
+    <script src="bird.js" defer></script>
+</head>
+<body>
+    <div class="background"></div>
+    <div class="bird-selection">
+        <h2>Select Your Bird</h2>
+        <div class="birds">
+            <img src="./yellowbird.jpeg-removebg-preview.png" alt="yellow bird" class="selectable-bird" data-bird="yellowbird.jpeg-removebg-preview.png">
+            <img src="./Bird.png" alt="blue bird" class="selectable-bird" data-bird="bluebird.png">
+            <img src="./peachbird-removebg-preview.png" alt="red bird" class="selectable-bird" data-bird="redbird.png">
+        </div>
+        <button id="start-game">Start Game</button>
+    </div>
+    <img src="" alt="bird-img" class="bird" id="bird-1">
+    <div class="message">
+        Enter To Start Game <p><span style="color: red;">&uarr;</span> ArrowUp to Control</p>
+    </div>
+    <div class="score">
+        <span class="highscore_title">High Score: </span>
+        <span class="highscore_val"></span><br>
+        <span class="score_title"></span>
+        <span class="score_val"></span>
+        
+    </div>
+    <div class="controls">
+        <button id="pause">Pause</button>
+        <button id="resume" style="display:none;">Resume</button>
+    </div>
+</body>
+</html>
